@@ -1,3 +1,3 @@
 # Grundlagen
-### Folge3nde Link wurden zur Erstellung der Software Verwendet
+### Folge Links wurden zur Erstellung der IR-Kran-Steuerungs-Software Verwendet
 Link1
